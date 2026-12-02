@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post a Job</title>
+  <link rel="shortcut icon" type="image/x-icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/postajob.css">
+</head>
+<body>
+  <div class="container"> 
+    <a href="index.html">
+    <img src="img/logo.png" alt="" style="border-radius: 50%; width: 190px; height: 120px;">
+</a>
+    <h1>Post a Job</h1>
+    <form>
+      <div class="input-group">
+        <label for="job-title">Job Title</label>
+        <input type="text" id="job-title" name="job-title" required>
+      </div>
+      <div class="input-group">
+        <label for="company">Company</label>
+        <input type="text" id="company" name="company" required>
+      </div>
+      <div class="input-group">
+        <label for="location">Location</label>
+        <input type="text" id="location" name="location" required>
+      </div>
+      <div class="input-group">
+        <label for="description">Job Description</label>
+        <textarea id="description" name="description" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="post-btn">Post Job</button>
+    </form>
+  </div>
+</body>
+</html>

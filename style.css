@@ -1,0 +1,71 @@
+/* General page styles */
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  /* Container for the login form */
+  .login-container {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    width: 300px;
+  }
+  
+  /* Header style */
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  /* Input field styles */
+  .input-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #676666;
+    background-color: black;
+    color: grey;
+    font-size: 1rem;
+    border-radius: 5px;
+  }
+  
+  input[type="text"]:focus,
+  input[type="password"]:focus {
+    outline: none;
+    border-color: #707070;
+  }
+  
+  /* Button styles */
+  .login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: grey;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: 2px solid rgb(83, 83, 83);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Hover effect */
+  .login-btn:hover {
+    background-color: black;
+    color: rgb(97, 97, 97);
+  }
+  
